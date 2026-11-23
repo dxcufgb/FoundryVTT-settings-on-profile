@@ -1,0 +1,32 @@
+{
+  "id": "dxcufgbs-settings-on-profile",
+  "title": "Dxcufgb's Settings on Profile",
+  "description": "Saves every player's and the GM's client settings, from every module and keybindings included, on their Foundry user profile, so they keep them on any computer or browser.",
+  "version": "0.1.0",
+  "authors": [
+    {
+      "name": "Dxcufgb",
+      "url": "https://github.com/Dxcufgb"
+    }
+  ],
+  "compatibility": {
+    "minimum": "13",
+    "verified": "13"
+  },
+  "url": "https://github.com/dxcufgb/FoundryVTT-settings-on-profile",
+  "manifest": "https://github.com/dxcufgb/FoundryVTT-settings-on-profile/releases/latest/download/module.json",
+  "download": "https://github.com/dxcufgb/FoundryVTT-settings-on-profile/releases/latest/download/module.zip",
+  "bugs": "https://github.com/dxcufgb/FoundryVTT-settings-on-profile/issues",
+  "readme": "https://github.com/dxcufgb/FoundryVTT-settings-on-profile#readme",
+  "license": "LICENSE",
+  "esmodules": [
+    "scripts/main.js"
+  ],
+  "languages": [
+    {
+      "lang": "en",
+      "name": "English",
+      "path": "lang/en.json"
+    }
+  ]
+}
